@@ -1,7 +1,7 @@
 ## Interface: 16001
 # Interfaz de la beta 1.60.1 de WoW Forever (como DungeonQuestAtlas). Comprobar en el
 # cliente con /dump select(4, GetBuildInfo()) y actualizar si cambia en el lanzamiento.
-## Version: 1.07
+## Version: 1.08
 ## Author: Pirson
 
 ## IconTexture: Interface\AddOns\HandyNotes_DungeonRaidLocations-Forever\img\logo_hndl
@@ -99,6 +99,7 @@
 ## Notes-viVN: |cFF33CCFFHiển thị lối vào các hầm ngục và raid của WoW Forever trên bản đồ.|r
 
 ## RequiredDeps: HandyNotes
+## SavedVariables: HNDungeonRaidLocationsForeverDB
 
 ## X-Curse-Project-ID: 1743547
 ## X-Wago-ID: qGYB8eNg
@@ -106,6 +107,7 @@
 ## X-Copyright: Copyright (c) 2025-2026 Pirson
 ## X-Website: https://github.com/Pirson-s-Addons/HandyNotes_DungeonRaidLocations-Forever
 ## X-Localizations: enUS, esES, esMX, deDE, frFR, itIT, ptBR, ruRU, koKR, zhCN, zhTW, plPL, svSE, noNO, trTR, jaJP, arSA, hiIN, thTH, viVN, csCZ
+## AddonCompartmentFunc: HandyNotes_DungeonRaidLocationsForever_OnAddonCompartmentClick
 
 # Solo WoW Forever: el sufijo _Camelot es el game type que busca ese cliente, y
 # sin un .toc generico ningun otro cliente lista el addon (como DungeonQuestAtlas).
@@ -132,4 +134,8 @@ Locales/viVN.lua
 Locales/csCZ.lua
 
 Data/Entrances.lua
+Data/ZoneLevels.lua
 Core/Core.lua
+Core/ZoneLevels.lua
+UI/About.lua
+UI/Options.lua

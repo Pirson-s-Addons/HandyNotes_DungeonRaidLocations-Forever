@@ -69,7 +69,16 @@ end
 local handler = {}
 
 -- HandyNotes: coord, mapID de la zona (la traduce al mapa visto), icono, escala, alfa
+-- Con Dungeon Quest Atlas cargado, mandan sus entradas: en los mapas del mundo donde las
+-- pinta (segun sus opciones) estas no salen, para no tener dos iconos en la misma puerta.
+-- En el minimapa DQA no pinta entradas: ahi siguen las de este plugin.
+local function DQAShows(mapID)
+    local api = DungeonQuestAtlasAPI
+    return api and api.ShowsMapEntrances and api.ShowsMapEntrances(mapID) or false
+end
+
 function handler:GetNodes2(mapID, minimap)
+    if not minimap and DQAShows(mapID) then return function() end end
     local zones = not minimap and ZonesIn(mapID) or { mapID }
     local scale = #zones == 1 and zones[1] == mapID and ZONE_SCALE or CONTINENT_SCALE
     local i, coord, list = 1, nil, nil
