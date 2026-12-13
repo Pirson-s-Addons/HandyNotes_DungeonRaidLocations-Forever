@@ -9,12 +9,16 @@ local ZONE_SCALE, CONTINENT_SCALE = 3, 2.25
 
 -- ns.points[mapID][coord] = { entrada, ... } (varias si comparten puerta: Roca Negra)
 ns.points = {}
-for _, e in ipairs(ns.Entrances) do
-    local coord = math.floor(e.x * 100 + 0.5) * 10000 + math.floor(e.y * 100 + 0.5)
-    local zone = ns.points[e.mapID] or {}
-    ns.points[e.mapID] = zone
+local function AddPoint(door, e)
+    local coord = math.floor(door.x * 100 + 0.5) * 10000 + math.floor(door.y * 100 + 0.5)
+    local zone = ns.points[door.mapID] or {}
+    ns.points[door.mapID] = zone
     zone[coord] = zone[coord] or {}
     table.insert(zone[coord], e)
+end
+for _, e in ipairs(ns.Entrances) do
+    AddPoint(e, e)
+    for _, door in ipairs(e.extraEntrances or {}) do AddPoint(door, e) end
 end
 
 function ns.EntranceName(e)
