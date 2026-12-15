@@ -46,8 +46,8 @@ ns.Entrances = {
     { key = "UBRS", name = "Upper Blackrock Spire", instanceID = 229, part = "UPPER", minLevel = 59, maxLevel = 60, mapID = 1428, x = 29.4, y = 38.3 },
     { key = "WC", name = "Wailing Caverns", instanceID = 43, minLevel = 15, maxLevel = 24, mapID = 1413, x = 46.0, y = 36.4 },
     { key = "ZF", name = "Zul'Farrak", instanceID = 209, minLevel = 44, maxLevel = 54, mapID = 1446, x = 38.7, y = 19.5 },
-    { key = "BARROW", name = "The Barrow Deeps", names = { esES = "Las Profundidades de los Túmulos", deDE = "Die Grabhügeltiefen", frFR = "Les Profondeurs des Tumulus", itIT = "Profondità dei Tumuli", ptBR = "Profundezas dos Túmulos", ruRU = "Глубины Курганов", koKR = "무덤 심연", zhCN = "古冢深渊", zhTW = "古塚深淵" }, size = 10, mapID = 2482, x = 70.0, y = 62.0,
+    { key = "BARROW", name = "The Barrow Deeps", instanceID = 3052, names = { esES = "Cavernas del Túmulo", deDE = "Die Tiefengrabhügel", frFR = "Les profondeurs des Saisons", ptBR = "Profundezas Tumulares", ruRU = "Обитель", koKR = "지하굴", zhCN = "深穴", zhTW = "地深獸穴" }, size = 10, mapID = 2482, x = 70.0, y = 62.0,
         extraEntrances = { { mapID = 1452, x = 49.8, y = 47.2 } } },
-    { key = "HYJAL", name = "Hyjal Summit", names = { esES = "La Cima Hyjal", deDE = "Hyjalgipfel", frFR = "Sommet d’Hyjal", itIT = "Sommità di Hyjal", ptBR = "Pico Hyjal", ruRU = "Вершина Хиджала", koKR = "하이잘 정상", zhCN = "海加尔峰", zhTW = "海加爾山之巔" }, size = 20, mapID = 2482, x = 89.0, y = 32.0 },
+    { key = "HYJAL", name = "Hyjal Summit", instanceID = 2981, names = { esES = "Cima Hyjal", deDE = "Hyjalgipfel", frFR = "Sommet d’Hyjal", ptBR = "Pico Hyjal", ruRU = "Вершина Хиджала", koKR = "하이잘 정상", zhCN = "海加尔峰", zhTW = "海加爾山之巔" }, size = 20, mapID = 2482, x = 89.0, y = 32.0 },
     { key = "ONYXIA", name = "Onyxia's Lair", instanceID = 249, size = 40, mapID = 1445, x = 52.9, y = 78.2 },
 }

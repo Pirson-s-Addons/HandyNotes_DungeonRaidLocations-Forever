@@ -84,6 +84,7 @@ end
 function handler:GetNodes2(mapID, minimap)
     if not minimap and DQAShows(mapID) then return function() end end
     local zones = not minimap and ZonesIn(mapID) or { mapID }
+    if zones[1] ~= mapID and ns.db and not ns.db.continentPins then return function() end end
     local scale = #zones == 1 and zones[1] == mapID and ZONE_SCALE or CONTINENT_SCALE
     local i, coord, list = 1, nil, nil
     return function()

@@ -28,7 +28,7 @@ Plugin de [HandyNotes](https://www.curseforge.com/wow/addons/handynotes) que mar
 - 35 entradas de mazmorra, también las nuevas de Forever (City of Dalaran, Excavation Site, Hall of Thanes, Ruins of Lordaeron, La Ciudad Sumergida, Bastión Krol'dok, Prisión de Alcaz, Bastión Fauce Negra, Terraza del Modelador), y las tres bandas: la Guarida de Onyxia, The Barrow Deeps (sus puertas del Monte Hyjal y de Cuna del Invierno) y la Cima Hyjal.
 - Cada ala con su propio pin: Monasterio Escarlata, La Masacre y Stratholme.
 - Tooltip con el nombre en el idioma del juego y su rango de niveles (bandas: número de jugadores).
-- Pines en el mapa de zona, el del continente y el minimapa, con los iconos de mazmorra y banda del propio juego.
+- Pines en el mapa de zona, el del continente y el minimapa, con los iconos de mazmorra y banda del propio juego. Los del continente se pueden quitar en `/drlf` para verlos solo en los mapas de zona.
 - Niveles de zona en el mapa del mundo: pasa el ratón por una zona y su rango de niveles sale debajo del nombre, con los colores de dificultad de las misiones para tu personaje (gris si es baja, amarillo si es para ti, rojo si es alta). Se puede desactivar.
 - Las mismas entradas que [Dungeon Quest Atlas Forever](https://github.com/Pirson-s-Addons/DungeonQuestAtlas).
 - Traducido a 20 idiomas.

@@ -6,7 +6,7 @@ local _, ns = ...
 -- El juego ya lo pone junto al nombre si C_Map.GetMapLevels da niveles; en Forever da 0,
 -- asi que salen de Data/ZoneLevels.lua. El rotulo de Blizzard no se toca: solo se lee.
 
-ns.defaults = { zoneLevels = true }
+ns.defaults = { zoneLevels = true, continentPins = true }
 
 function ns.ZoneLevelColor(minLevel, maxLevel)
     local level = UnitLevel("player")

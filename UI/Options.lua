@@ -44,18 +44,37 @@ local function CreateOptions()
         ns.db.zoneLevels = self:GetChecked() and true or false
     end)
 
-    Separator(panel, -120)
+    local pins = CreateFrame("CheckButton", "HNDungeonRaidLocationsForeverContinentPinsCB", panel,
+        "InterfaceOptionsCheckButtonTemplate")
+    pins:SetPoint("TOPLEFT", MARGIN_X, -108)
+    _G[pins:GetName() .. "Text"]:SetText(L["CONTINENT_PINS"])
+    ns.AddTooltip(pins, L["CONTINENT_PINS_TOOLTIP"])
+    local function Refresh()
+        if HandyNotes and HandyNotes.SendMessage then
+            HandyNotes:SendMessage("HandyNotes_NotifyUpdate", "DungeonRaidLocationsForever")
+        end
+    end
+    pins:SetScript("OnClick", function(self)
+        ns.db.continentPins = self:GetChecked() and true or false
+        Refresh()
+    end)
+
+    Separator(panel, -148)
 
     local reset = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
     reset:SetSize(180, 26)
-    reset:SetPoint("TOPLEFT", MARGIN_X, -136)
+    reset:SetPoint("TOPLEFT", MARGIN_X, -164)
     reset:SetText(L["DEFAULTS"])
     ns.AddTooltip(reset, L["DEFAULTS_TOOLTIP"])
 
-    panel:SetScript("OnShow", function() cb:SetChecked(ns.db.zoneLevels) end)
+    panel:SetScript("OnShow", function()
+        cb:SetChecked(ns.db.zoneLevels)
+        pins:SetChecked(ns.db.continentPins)
+    end)
     reset:SetScript("OnClick", function()
         for k, v in pairs(ns.defaults) do ns.db[k] = v end
         panel:GetScript("OnShow")()
+        Refresh()
     end)
 
     local general = Settings.RegisterCanvasLayoutSubcategory(ns.CreateAbout(), panel, L["GENERAL"])
