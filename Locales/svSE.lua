@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d spelare"
+L["RIGHT_CLICK"] = "Högerklicka: sätt en vägpunkt"
 
 -- Opciones
 L["VERSION"] = "Version:"

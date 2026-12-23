@@ -113,7 +113,23 @@ function handler:OnEnter(mapID, coord)
             GameTooltip:AddLine(L["LEVELS"]:format(e.minLevel, e.maxLevel), 1, 1, 1)
         end
     end
+    GameTooltip:AddLine(L["RIGHT_CLICK"], 0.6, 0.6, 0.6)
     GameTooltip:Show()
+end
+
+-- Clic derecho: camino hasta la entrada, con TomTom si esta y si no con el marcador del juego
+function handler:OnClick(button, down, mapID, coord)
+    local list = button == "RightButton" and not down and ns.points[mapID] and ns.points[mapID][coord]
+    if not list then return end -- HandyNotes avisa al pulsar y al soltar
+    local x, y = HandyNotes:getXY(coord)
+    if TomTom and TomTom.AddWaypoint then
+        TomTom:AddWaypoint(mapID, x, y, { title = ns.EntranceName(list[1]), persistent = false })
+    elseif C_Map.CanSetUserWaypointOnMap(mapID) then
+        C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(mapID, x, y))
+        C_SuperTrack.SetSuperTrackedUserWaypoint(true)
+    else
+        UIErrorsFrame:AddMessage(MAP_PIN_INVALID_MAP, 1, 0.1, 0.1)
+    end
 end
 
 function handler:OnLeave()

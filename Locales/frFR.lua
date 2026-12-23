@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathédrale"
 L["MAIN_GATE"] = "Porte principale"
 L["SERVICE_GATE"] = "Entrée de service"
 L["RAID_PLAYERS"] = "%d joueurs"
+L["RIGHT_CLICK"] = "Clic droit : placer un point de passage"
 
 -- Opciones
 L["VERSION"] = "Version :"

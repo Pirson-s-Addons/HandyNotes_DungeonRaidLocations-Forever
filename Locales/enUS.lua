@@ -23,6 +23,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d players"
+L["RIGHT_CLICK"] = "Right click: set a waypoint"
 
 -- Opciones
 L["VERSION"] = "Version:"

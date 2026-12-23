@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d人"
+L["RIGHT_CLICK"] = "右クリック：目的地を設定"
 
 -- Opciones
 L["VERSION"] = "バージョン："

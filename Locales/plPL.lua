@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "Graczy: %d"
+L["RIGHT_CLICK"] = "Prawy przycisk: ustaw punkt trasy"
 
 -- Opciones
 L["VERSION"] = "Wersja:"

@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "대성당"
 L["MAIN_GATE"] = "정문"
 L["SERVICE_GATE"] = "후문"
 L["RAID_PLAYERS"] = "%d인"
+L["RIGHT_CLICK"] = "오른쪽 클릭: 경로 지점 설정"
 
 -- Opciones
 L["VERSION"] = "버전:"

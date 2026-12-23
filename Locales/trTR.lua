@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d oyuncu"
+L["RIGHT_CLICK"] = "Sağ tık: yol noktası koy"
 
 -- Opciones
 L["VERSION"] = "Sürüm:"

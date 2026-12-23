@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "大教堂"
 L["MAIN_GATE"] = "正門"
 L["SERVICE_GATE"] = "後門"
 L["RAID_PLAYERS"] = "%d人"
+L["RIGHT_CLICK"] = "右鍵點擊：設定路徑點"
 
 -- Opciones
 L["VERSION"] = "版本："

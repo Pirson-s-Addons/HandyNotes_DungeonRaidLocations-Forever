@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d لاعبين"
+L["RIGHT_CLICK"] = "نقرة يمنى: تعيين نقطة طريق"
 
 -- Opciones
 L["VERSION"] = "الإصدار:"

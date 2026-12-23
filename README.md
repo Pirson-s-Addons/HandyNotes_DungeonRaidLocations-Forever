@@ -32,6 +32,7 @@ A [HandyNotes](https://www.curseforge.com/wow/addons/handynotes) plugin that pin
 - Zone levels on the world map: hover a zone and its level range shows under its name, in the quest difficulty colours for your character (grey too low, yellow right for you, red too high). It can be turned off.
 - Same entrances as [Dungeon Quest Atlas Forever](https://github.com/Pirson-s-Addons/DungeonQuestAtlas).
 - Translated into 20 languages.
+- Right click an entrance to set a waypoint: TomTom if you have it, the game's own marker if not.
 
 ## Usage
 

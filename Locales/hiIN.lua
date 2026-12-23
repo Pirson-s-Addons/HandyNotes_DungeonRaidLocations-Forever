@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d खिलाड़ी"
+L["RIGHT_CLICK"] = "राइट क्लिक: रास्ते का निशान लगाएँ"
 
 -- Opciones
 L["VERSION"] = "संस्करण:"

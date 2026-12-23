@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Собор"
 L["MAIN_GATE"] = "Главные врата"
 L["SERVICE_GATE"] = "Черный ход"
 L["RAID_PLAYERS"] = "Игроков: %d"
+L["RIGHT_CLICK"] = "Правый клик: поставить метку"
 
 -- Opciones
 L["VERSION"] = "Версия:"

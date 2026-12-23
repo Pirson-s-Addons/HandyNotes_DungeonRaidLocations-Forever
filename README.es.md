@@ -32,6 +32,7 @@ Plugin de [HandyNotes](https://www.curseforge.com/wow/addons/handynotes) que mar
 - Niveles de zona en el mapa del mundo: pasa el ratón por una zona y su rango de niveles sale debajo del nombre, con los colores de dificultad de las misiones para tu personaje (gris si es baja, amarillo si es para ti, rojo si es alta). Se puede desactivar.
 - Las mismas entradas que [Dungeon Quest Atlas Forever](https://github.com/Pirson-s-Addons/DungeonQuestAtlas).
 - Traducido a 20 idiomas.
+- Clic derecho en una entrada para marcar el camino: con TomTom si lo tienes y, si no, con el marcador del juego.
 
 ## Uso
 

@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Kathedrale"
 L["MAIN_GATE"] = "Haupttor"
 L["SERVICE_GATE"] = "Dienstboteneingang"
 L["RAID_PLAYERS"] = "%d Spieler"
+L["RIGHT_CLICK"] = "Rechtsklick: Wegpunkt setzen"
 
 -- Opciones
 L["VERSION"] = "Version:"

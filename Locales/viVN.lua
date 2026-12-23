@@ -21,6 +21,7 @@ L["CATHEDRAL"] = "Cathedral"
 L["MAIN_GATE"] = "Main Gate"
 L["SERVICE_GATE"] = "Service Gate"
 L["RAID_PLAYERS"] = "%d người chơi"
+L["RIGHT_CLICK"] = "Chuột phải: đặt điểm dẫn đường"
 
 -- Opciones
 L["VERSION"] = "Phiên bản:"
